@@ -1,0 +1,4 @@
+secret.txt
+# Временные файлы
+*.log
+temp/
