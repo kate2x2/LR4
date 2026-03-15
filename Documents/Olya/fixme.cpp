@@ -7,3 +7,4 @@ int main() {
     cout << "Both changes are included" << endl;
     return 0;
 }
+// Ekaterina's feature development
