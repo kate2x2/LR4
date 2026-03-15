@@ -2,8 +2,8 @@
 using namespace std;
 
 int main() {
-    cout << "Hello from Ivan!" << endl;
-    cout << "This is Ivan's modification" << endl;
-    cout << "Ivan's third line" << endl;
+    cout << "Hello from Ekaterina and Olya!" << endl;
+    cout << "This is our joint work" << endl;
+    cout << "Both changes are included" << endl;
     return 0;
 }
